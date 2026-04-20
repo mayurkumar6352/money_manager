@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#0C1650"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded square -->
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- Subtle inner glow ring -->
+  <rect x="1.5" y="1.5" width="29" height="29" rx="6" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <!-- Two horizontal bars (wallet/₹ motif) -->
+  <rect x="9" y="10" width="14" height="2.5" rx="1.25" fill="white"/>
+  <rect x="11" y="14" width="10" height="2.5" rx="1.25" fill="rgba(255,255,255,0.75)"/>
+  <!-- Trending-up arrow -->
+  <polyline points="9,22 14,17.5 18,20 23,14" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arrow head -->
+  <polyline points="20,13.5 23,14 22.5,17" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
